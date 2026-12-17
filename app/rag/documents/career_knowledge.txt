@@ -1,0 +1,112 @@
+CAREER INTELLIGENCE KNOWLEDGE BASE
+
+This document contains general career-development knowledge
+for an AI-based career intelligence system.
+
+MACHINE LEARNING ENGINEER
+
+A Machine Learning Engineer typically works on developing,
+training, evaluating, deploying, and maintaining machine
+learning systems.
+
+Common areas of work can include:
+
+- Machine learning model development
+- Data preprocessing
+- Feature engineering
+- Model evaluation
+- Machine learning application development
+- Model deployment
+- Model monitoring
+- Software engineering practices
+- Cloud platforms
+- MLOps
+- APIs and production systems
+
+A candidate interested in Machine Learning Engineering may
+benefit from developing both machine learning knowledge and
+software engineering skills.
+
+DATA SCIENTIST
+
+A Data Scientist commonly works with data to identify
+patterns, generate insights, build predictive models, and
+support data-driven decision making.
+
+Common areas of work can include:
+
+- Data analysis
+- Statistical reasoning
+- Data preprocessing
+- Feature engineering
+- Machine learning
+- Data visualization
+- Predictive modeling
+- SQL
+- Python
+- Communication of analytical findings
+
+Candidates interested in Data Science may benefit from
+combining analytical thinking, programming, statistics,
+machine learning, and domain understanding.
+
+COMPUTER VISION / AI
+
+Computer Vision and AI roles can involve developing systems
+that understand or process images and visual information.
+
+Possible areas include:
+
+- Image processing
+- Computer vision
+- Optical character recognition
+- Deep learning
+- Convolutional neural networks
+- Object detection
+- Image classification
+- Document understanding
+- Vision-based AI applications
+
+Candidates interested in Computer Vision may benefit from
+combining programming, machine learning, deep learning,
+image processing, and practical AI application development.
+
+MLOPS
+
+MLOps focuses on applying software engineering and
+operational practices to machine learning systems.
+
+Relevant areas can include:
+
+- Model deployment
+- Model monitoring
+- Model versioning
+- Data and model pipelines
+- Reproducibility
+- Containerization
+- Cloud infrastructure
+- Continuous integration and deployment
+
+MLOps knowledge can help candidates move machine learning
+models from experimental environments toward reliable
+production systems.
+
+SOFTWARE ENGINEERING FOR AI
+
+AI applications often require software engineering skills
+in addition to machine learning knowledge.
+
+Relevant areas can include:
+
+- Version control
+- Git
+- Software design
+- Testing
+- APIs
+- Backend development
+- Application deployment
+- Code organization
+- Documentation
+
+Developing these skills can help candidates build more
+maintainable and deployable AI applications.
